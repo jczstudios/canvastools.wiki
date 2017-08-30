@@ -1,0 +1,1 @@
+The CanvasTools Notification API allows you to display notifications to the user through CanvasTools. Instead of using the Chrome Notification API and asking for notification permissions, you can use the CanvasTools Notification API.
