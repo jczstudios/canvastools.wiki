@@ -1,8 +1,5 @@
 ### API Documentation
 Notifications
-
-Create
-
+* Create
 My School
-
-Set
+* Set
