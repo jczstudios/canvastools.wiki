@@ -1,5 +1,5 @@
 ## CanvasTools API Wiki
-* Introduction
+* [Introduction](https://github.com/jczstudios/canvastools/wiki/Introduction)
 ### Notifications
 * Create
 ### My School
