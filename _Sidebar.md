@@ -1,3 +1,5 @@
-# API Documentation
-## Notifications
-### Create
+API Documentation
+### Notifications
+* Create
+### My School
+* Set
