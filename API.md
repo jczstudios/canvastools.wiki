@@ -10,12 +10,32 @@ Currently the only method available for notifications is create. You can specify
 // The ID of the CanvasTools Chrome Extension (Don't change this)
 var editorExtensionId = "gmdmngbeceipkojacdoljnllcnfpdgce";
 var notification = {
-    title: "Notification Test",
-    message: "Greeting CanvasTools from Canvas!"
+    create: {
+        title: "Notification Test",
+        message: "Greeting CanvasTools from Canvas!"
+    }
 }
 chrome.runtime.sendMessage(editorExtensionId, notification, function(response) {
-    if (response.notification)
+    if (response.notification.create)
         // The notification was created successfully
         console.log('Notification Created Successfully!')
+});
+```
+## My School
+CanvasTools My School was added in version 0.0.2.1. It allows schools to display information on the CanvasTools My School page. Schools can use this to display messages, updates, and important information that students should have easy access to. Every time this method is used, it will override the existing content even if it's from a different Instructure sub-domain.
+### Set
+The set method allows you to set the My School information.
+```
+// The ID of the CanvasTools Chrome Extension (Don't change this)
+var editorExtensionId = "gmdmngbeceipkojacdoljnllcnfpdgce";
+var mySchool = {
+	set: {
+		title: "Example High School",
+		text: "Hello student. This is a piece of an important information."
+	}
+}
+chrome.runtime.sendMessage(editorExtensionId, notification, function(response) {
+  	if (response.mySchool.set)
+  		console.log('My School Information Set!')
 });
 ```
