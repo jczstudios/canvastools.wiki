@@ -15,4 +15,4 @@ var notification = {
 chrome.runtime.sendMessage(editorExtensionId, notification, function(response) {
     if (response.notification)
         console.log('Notification Created Successfully!')
-});```
+});'
