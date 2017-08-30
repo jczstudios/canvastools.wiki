@@ -1,4 +1,4 @@
-### API Documentation
+## CanvasTools API Wiki
 * Introduction
 ### Notifications
 * Create
