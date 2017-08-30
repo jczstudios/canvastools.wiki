@@ -1,4 +1,4 @@
-The set method allows you to set the My School information.
+The set method allows you to set the My School information. Every time this method is used, it will override the existing content even if it's from a different Instructure sub-domain.
 ```
 // The ID of the CanvasTools Chrome Extension (Don't change this)
 var editorExtensionId = "gmdmngbeceipkojacdoljnllcnfpdgce";
