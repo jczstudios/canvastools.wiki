@@ -1,4 +1,5 @@
-## API Documentation
+### API Documentation
+* Introduction
 ### Notifications
 * Create
 ### My School
