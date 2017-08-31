@@ -8,7 +8,7 @@ var mySchool = {
         text: "Hello student. This is a piece of an important information."
     }
 }
-chrome.runtime.sendMessage(editorExtensionId, notification, function(response) {
+chrome.runtime.sendMessage(editorExtensionId, {mySchool: mySchool}, function(response) {
     if (response.mySchool.set)
         console.log('My School Information Set!')
 });
