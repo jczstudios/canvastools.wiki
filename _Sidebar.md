@@ -1,4 +1,6 @@
-## CanvasTools API Wiki
+# CanvasTools Wiki
+* [Update Log](https://github.com/jczstudios/canvastools/wiki/Update-Log)
+## API Documentation
 * [Introduction](https://github.com/jczstudios/canvastools/wiki)
 * [Setup](https://github.com/jczstudios/canvastools/wiki/Setup)
 ### [Notifications](https://github.com/jczstudios/canvastools/wiki/Notifications)
