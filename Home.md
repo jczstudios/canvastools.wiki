@@ -1,1 +1,1 @@
-Welcome to the CanvasTools API wiki! Please use the sidebar to get started.
+Welcome to the CanvasTools API documentation wiki. The CanvasTools API was created to allow administrators on Canvas the ability to interact with CanvasTools.
