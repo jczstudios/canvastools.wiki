@@ -13,3 +13,5 @@ chrome.runtime.sendMessage(editorExtensionId, notification, function(response) {
         console.log('My School Information Set!')
 });
 ```
+Executing the above code would result in a My School page that looks like this:
+![](http://i.imgur.com/zgKziMj.png)
