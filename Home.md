@@ -1,1 +1,1 @@
-Welcome to the CanvasTools API documentation wiki. The CanvasTools API was created to allow administrators on Canvas the ability to interact with CanvasTools.
+Welcome to the CanvasTools API documentation wiki. The CanvasTools API was created to allow administrators on Canvas and web applications the ability to interact with CanvasTools.
