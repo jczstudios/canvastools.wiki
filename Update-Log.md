@@ -1,3 +1,9 @@
+### 0.0.2.3
+* Added CanvasTools Editor
+* Added CanvasTools Quick Launcher
+* Added optional, opt-in analytics in the Support tab of the CanvasTools Control Panel
+* Bug fix for auto-fill and auto-login
+* **CanvasTools API has been delayed and is not included in this update**
 ### 0.0.2.2
 * Added new shop
 * Ended Download Manager test period
