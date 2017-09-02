@@ -1,3 +1,5 @@
+### 0.0.2.4
+* Added CanvasTools Footer menu to the CanvasTools Editor
 ### 0.0.2.3
 * Added CanvasTools Editor
 * Added CanvasTools Quick Launcher
