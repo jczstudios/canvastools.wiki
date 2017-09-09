@@ -1,4 +1,4 @@
-### 0.0.2.5
+### 0.0.2.6
 * Bug fix for certain items not showing up (Calender)
 * New server added for experimental CanvasTools Streaming feature
 ### 0.0.2.5
