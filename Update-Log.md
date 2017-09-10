@@ -1,9 +1,7 @@
-### 0.0.2.9
-* Added time interval for rendering CanvasTools HTML so dynamic pages are effected
-### 0.0.2.8
-* Added CanvasTools API including updated CanvasTools My School
-### 0.0.2.7
+### 0.0.2.7 - 0.0.2.9 (9/10/2017)
 * Corrected error with permissions
+* Added CanvasTools API including updated CanvasTools My School
+* Added time interval for rendering CanvasTools HTML so dynamic pages are effected
 ### 0.0.2.6
 * Bug fix for certain items not showing up (Calender)
 * New server added for experimental CanvasTools Streaming feature
