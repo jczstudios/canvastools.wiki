@@ -1,3 +1,7 @@
+### 0.0.2.8
+* Added CanvasTools API including updated CanvasTools My School
+### 0.0.2.7
+* Corrected error with permissions
 ### 0.0.2.6
 * Bug fix for certain items not showing up (Calender)
 * New server added for experimental CanvasTools Streaming feature
