@@ -1,3 +1,5 @@
+### 0.0.2.9
+* Added time interval for rendering CanvasTools HTML so dynamic pages are effected
 ### 0.0.2.8
 * Added CanvasTools API including updated CanvasTools My School
 ### 0.0.2.7
