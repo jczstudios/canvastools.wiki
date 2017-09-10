@@ -1,4 +1,4 @@
-### 0.0.2.7 - 0.0.2.9 (9/10/2017)
+### 0.0.2.7 - 0.0.2.9 _(9/10/2017)_
 * Corrected error with permissions
 * Added CanvasTools API including updated CanvasTools My School
 * Added time interval for rendering CanvasTools HTML so dynamic pages are effected
