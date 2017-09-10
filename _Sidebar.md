@@ -1,5 +1,6 @@
 # CanvasTools Wiki
 * [Update Log](https://github.com/jczstudios/canvastools/wiki/Update-Log)
+* [HTML Tricks](https://github.com/jczstudios/canvastools/wiki/HTML-Tricks)
 ## API Documentation
 * [Introduction](https://github.com/jczstudios/canvastools/wiki)
 * [Setup](https://github.com/jczstudios/canvastools/wiki/Setup)
