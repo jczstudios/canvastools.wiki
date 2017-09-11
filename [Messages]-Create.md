@@ -7,6 +7,7 @@ The create method allows you to send messages on behalf of the user. When called
 * disabledFields: An array of fields that the user will not be able to edit. For example, you might not want the user to be able to edit the recipient. In the code below, both the recipient and the subject fields have been disabled from editing by the user.
 ### Canvas Code
 Instead of using Javascript, you can now use Canvas Code. Simply add this HTML onto any content area in Canvas and it will be rendered with CanvasTools. The fields remain the same. Just use the example below.
+**You can also use the CanvasTools Editor for a faster and cleaner method**
 ```
 <div class="hidden canvastools canvastools-message-send">
 	<a class="Button canvastools-button">Send Message</a>
