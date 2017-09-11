@@ -1,3 +1,6 @@
+### 0.0.3.0 _(9/11/2017)_
+* Added new Canvas Code
+* Added Canvas Code section to the CanvasTools editor
 ### 0.0.2.7 - 0.0.2.9 _(9/10/2017)_
 * Corrected error with permissions
 * Added CanvasTools API including updated CanvasTools My School
