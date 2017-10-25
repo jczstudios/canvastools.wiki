@@ -11,4 +11,4 @@
 ### Messages
 * [Create Method](https://github.com/jczstudios/canvastools/wiki/%5BMessages%5D-Create)
 ### [Editor](https://github.com/jczstudios/canvastools/wiki/Editor)
-* [Open Method](https://github.com/jczstudios/canvastools/wiki/%5BMessages%5D-Create)
+* [Open Method](https://github.com/jczstudios/canvastools/wiki/%5BEditor%5D-Open)
