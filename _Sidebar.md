@@ -10,3 +10,5 @@
 * [Set Method](https://github.com/jczstudios/canvastools/wiki/%5BMy-School%5D-Set-Method)
 ### Messages
 * [Create Method](https://github.com/jczstudios/canvastools/wiki/%5BMessages%5D-Create)
+### [Editor](https://github.com/jczstudios/canvastools/wiki/Editor)
+* [Open Method](https://github.com/jczstudios/canvastools/wiki/%5BMessages%5D-Create)
