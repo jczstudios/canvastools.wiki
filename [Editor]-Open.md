@@ -10,7 +10,7 @@ var editor = {
 	}
 }
 chrome.runtime.sendMessage(editorExtensionId, {editor: editor}, function(response) {
-    if (response.message.send)
-        console.log('Message prompt created successfully!')
+    if (response.editor.open)
+        console.log('Editor opened successfully!')
 });
 ```
