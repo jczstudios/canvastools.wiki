@@ -1,2 +1,3 @@
 With the CanvasTools OAuth flow, members of your institution will be able to easily sign in to CanvasTools with there Canvas account. The OAuth flow is secure and gives institutions more security. We have made it easy to implement and only requires a Canvas admin with permission for developer keys. To sign up, [visit this site here](https://jczstudios.github.io/canvastools/institutions.html).
-![This is what a user is presented with when using sign in with Canvas.](https://jczstudios.github.io/img/wiki/oauth.png)
+### When users sign in with Canvas, they are presented with this screen:
+![](https://jczstudios.github.io/img/wiki/oauth.png)
