@@ -1,4 +1,4 @@
-### 0.0.3.3 _(11/5/2017)_
+### 0.0.3.3 _(11/4/2017)_
 * Added launcher to the CanvasTools icon (Right click the icon to access the launcher)
 * Removed the outdated recording function
 * Decreased the size of the CanvasTools popup (Left clicking on the icon)
