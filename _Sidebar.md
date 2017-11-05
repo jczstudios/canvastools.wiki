@@ -1,5 +1,6 @@
 # CanvasTools Wiki
 * [About CanvasTools](https://github.com/jczstudios/canvastools/wiki/What-is-CanvasTools%3F)
+* [Implement sign in with Canvas](https://github.com/jczstudios/canvastools/wiki/Sign-in-with-Canvas-(OAuth-Flow))
 * [Update Log](https://github.com/jczstudios/canvastools/wiki/Update-Log)
 * [HTML Tricks](https://github.com/jczstudios/canvastools/wiki/HTML-Tricks)
 ## API Documentation
