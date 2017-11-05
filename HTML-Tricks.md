@@ -1,4 +1,4 @@
-CanvasTools includes a few features that users can utilize by just adding simple HTML.
+CanvasTools includes a few features that administrators and teachers can utilize by just adding simple HTML.
 ### Content only visible with CanvasTools
 If your content on Canvas requires a CanvasTools API function or you need the user to have CanvasTools, simply add:  
 ```
