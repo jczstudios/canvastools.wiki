@@ -15,7 +15,7 @@ If user hit the "deny" button, the response will return back false. Otherwise:
 * `userID`: The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
 * `canvasDomain`: Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
 * `tokenID`: The ID of the token, this is not usually needed but could be handy to have.
-The response will also contain your request body.
+* The response will also contain your request body.
 ### API Use
 ***
 ```
