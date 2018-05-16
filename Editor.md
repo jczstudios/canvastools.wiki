@@ -1,2 +1,1 @@
 The CanvasTools Editor allows users to create content for Canvas using different styles, buttons, and elements. With the CanvasTools Editor API, you can allow your users to use the editor for different purposes and prefill in the editor's content.
-**This API is not active yet.**
