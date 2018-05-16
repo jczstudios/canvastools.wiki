@@ -1,4 +1,5 @@
 Currently the only method available for notifications is create. You can specify a title, text, and make the notification require user dismissal. All three of these parameters must be specified.
+### [Demo](https://canvastools-demo.glitch.me/)
 ```
 // The ID of the CanvasTools Chrome Extension (Don't change this)
 var editorExtensionId = "gmdmngbeceipkojacdoljnllcnfpdgce";
