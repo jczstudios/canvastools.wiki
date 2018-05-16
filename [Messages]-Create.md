@@ -1,4 +1,5 @@
 The create method allows you to send messages on behalf of the user. When called, the user will be presented with a popup window that includes details of the message you wish to send. **For security, the user must click the "Send" button.** Certain fields in the popup can be disabled if you don't want the user to be able to edit them. For example, some applications may choose to show the message box natively or on the Canvas page itself. In this scenario, you should disable all fields when you initiate the call because the user already had a chance to enter their message.
+### [Demo](https://canvastools-demo.glitch.me/)
 ### Overview of fields
 ***
 * recipient: The Canvas ID of the user that will receive the message.
