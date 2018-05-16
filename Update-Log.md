@@ -1,3 +1,9 @@
+### 0.0.3.4 _(4/16/2018)_
+***
+* New CanvasTools authorization method, no longer requires user action
+* Simplified welcome page
+* Added Glitch projects to authorized API users (https://*.glitch.me/)
+* Added CanvasTools as a registered service in Canvas settings
 ### 0.0.3.3 _(11/4/2017)_
 ***
 * Added launcher to the CanvasTools icon (Right click the icon to access the launcher)
