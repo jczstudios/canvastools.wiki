@@ -2,12 +2,20 @@ Using this API, you can register your application through CanvasTools Applicatio
 ### [Demo](https://canvastools-demo.glitch.me/)
 ### Overview of fields
 ***
-* name: The name of the application.
-* description: A description of what the application does.
-* owner: The plain text name of the owner of the application.
-* homepageURL: The URL of your application.
-* details: We recommend using this field to explain to the user why you need to have account access.
-* tokenName: The name of the token that will show up in Canvas settings.
+* `name`: The name of the application.
+* `description`: A description of what the application does.
+* `owner`: The plain text name of the owner of the application.
+* `homepageURL`: The URL of your application.
+* `details`: We recommend using this field to explain to the user why you need to have account access.
+* `tokenName`: The name of the token that will show up in Canvas settings.
+### Response
+***
+If user hit the "deny" button, the response will return back false. Otherwise:
+* `token`: The access token you can use with the [Canvas API](https://canvas.instructure.com/doc/api/index.html). Token can be appended to all Canvas API requests (**https://canvas.instructure.com/api/v1/courses?access_token=<ACCESS-TOKEN>**)
+* `userID`: The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
+* `canvasDomain`: Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
+* `tokenID`: The ID of the token, this is not usually needed but could be handy to have.
+The response will also contain your request body.
 ### API Use
 ***
 ```
