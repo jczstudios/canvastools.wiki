@@ -10,7 +10,7 @@ Using this API, you can register your application through CanvasTools Applicatio
 * `tokenName`: The name of the token that will show up in Canvas settings.
 ### Response Body
 ***
-If user hit the "deny" button, the response will return back false. Otherwise:
+If user hit the "deny" button, the response will return back false. Otherwise you will receive an object with:
 * `token`: The access token you can use with the [Canvas API](https://canvas.instructure.com/doc/api/index.html). Token can be appended to all Canvas API requests (**https://canvas.instructure.com/api/v1/courses?access_token=<ACCESS-TOKEN>**)
 * `userID`: The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
 * `canvasDomain`: Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
