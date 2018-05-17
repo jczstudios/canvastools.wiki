@@ -10,7 +10,7 @@ Each application has its own content area in the CanvasTools Control Panel. Appl
 
 ### Response Body
 ***
-
+[An Application](https://github.com/jczstudios/canvastools/wiki/Types-%5BApplication%5D).
 ### API Use
 ***
 ```
