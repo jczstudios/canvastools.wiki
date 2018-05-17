@@ -1,6 +1,6 @@
 ### 0.0.3.4 _(4/16/2018)_
 ***
-* Added Editor API and new Application API
+* Added Editor API and new Applications API
 * New CanvasTools authorization method, no longer requires user action
 * Simplified welcome page
 * Added Glitch projects to authorized API users (https://*.glitch.me/) and Github.io pages.
