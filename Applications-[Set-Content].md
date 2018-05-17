@@ -1,4 +1,4 @@
-Each application has its own content area in the CanvasTools Control Panel. Applications can set text inside that can be updated on the fly as well as adding custom buttons to perform actions.
+Each application has its own content area in the CanvasTools Control Panel. Applications can set text inside that can be updated on the fly as well as adding custom buttons to perform actions. **Using the `Set Content` method must be used AFTER you have registered your application and stored your `tokenID`.**
 ### Request Body
 ***
 * `tokenID`: `String` Submit the ID of the token you received when you first used the register API on your application.
