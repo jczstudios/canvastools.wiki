@@ -16,3 +16,4 @@
 * [Open Method](https://github.com/jczstudios/canvastools/wiki/%5BEditor%5D-Open)
 ### Applications
 * [Register Method](https://github.com/jczstudios/canvastools/wiki/%5BApplications%5D-Register)
+* [Set Content Method](https://github.com/jczstudios/canvastools/wiki/Applications-%5BSet-Content%5D)
