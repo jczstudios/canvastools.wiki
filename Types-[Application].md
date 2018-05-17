@@ -12,8 +12,8 @@ A CanvasTools Application that can be registered through the API.
 * `tokenName`: `String` The name of the token that will show up in Canvas settings.
 * `userID`: `String` The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
 * `canvasDomain`: `String` Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
-* `content`: `String` HTML you want to display in the [application content area](https://imgur.com/vt7TCGa). You can use this to provide details on the status of your application, the user's information, etc.
-* `buttons`: `Array` An array of `button`s [your application will contain](https://imgur.com/Z0lnUPW).
+* `content`: `String` `Optional` HTML you want to display in the [application content area](https://imgur.com/vt7TCGa). You can use this to provide details on the status of your application, the user's information, etc.
+* `buttons`: `Array` `Optional` An array of `button`s [your application will contain](https://imgur.com/Z0lnUPW).
 * `button`: `Object` An object that goes inside the `buttons` array.
 * `button.name`: `String` The name of the button that will be displayed to the user.
 * `button.link`: `String` The URL the button will navigate to when clicked.
