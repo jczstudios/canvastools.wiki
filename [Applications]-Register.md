@@ -1,6 +1,6 @@
 Using this API, you can register your application through CanvasTools Applications and get your own Canvas LMS access token to perform actions on behalf of the user. Applications have unrestricted access and can be [managed through the CanvasTools Control Panel](https://imgur.com/8EeBYqp).
 ### [Demo](https://canvastools-demo.glitch.me/)
-### Overview of fields
+### Request Body
 ***
 * `name`: The name of the application.
 * `description`: A description of what the application does.
@@ -8,7 +8,7 @@ Using this API, you can register your application through CanvasTools Applicatio
 * `homepageURL`: The URL of your application.
 * `details`: We recommend using this field to explain to the user why you need to have account access.
 * `tokenName`: The name of the token that will show up in Canvas settings.
-### Response
+### Response Body
 ***
 If user hit the "deny" button, the response will return back false. Otherwise:
 * `token`: The access token you can use with the [Canvas API](https://canvas.instructure.com/doc/api/index.html). Token can be appended to all Canvas API requests (**https://canvas.instructure.com/api/v1/courses?access_token=<ACCESS-TOKEN>**)
