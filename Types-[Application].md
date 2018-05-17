@@ -1,16 +1,20 @@
 A CanvasTools Application that can be registered through the API.
 ### Body
 ***
-* `name`: The name of the application.
-* `owner`: The plain text name of the owner of the application.
-* `homepageURL`: The URL of your application.
-* `description`: A description of what the application does.
-* `site`: Partial URL of the site that called the register function.
-* `details`: We recommend using this field to explain to the user why you need to have account access.
+* `name`: `String` The name of the application.
+* `owner`: `String` The plain text name of the owner of the application.
+* `homepageURL`: `String` The URL of your application.
+* `description`: `String` A description of what the application does.
+* `site`: `String` Partial URL of the site that called the register function.
+* `details`: `String` We recommend using this field to explain to the user why you need to have account access.
 * `token`: The token
-* `tokenID`: The ID of the token, this is required for future CanvasTools API calls. We recommend storing it in your database or in cookies.
-* `tokenName`: The name of the token that will show up in Canvas settings.
-* `userID`: The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
-* `canvasDomain`: Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
-* `content`: The content displayed in the Applications section of the CanvasTools Control Panel. Set using Application.setContent API.
+* `tokenID`: `String` The ID of the token, this is required for future CanvasTools API calls. We recommend storing it in your database or in cookies.
+* `tokenName`: `String` The name of the token that will show up in Canvas settings.
+* `userID`: `String` The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
+* `canvasDomain`: `String` Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
+* `content`: `String` HTML you want to display in the [application content area](https://imgur.com/vt7TCGa). You can use this to provide details on the status of your application, the user's information, etc.
+* `buttons`: `Array` An array of `button`s [your application will contain](https://imgur.com/Z0lnUPW).
+* `button`: `Object` An object that goes inside the `buttons` array.
+* `button.name`: `String` The name of the button that will be displayed to the user.
+* `button.link`: `String` The URL the button will navigate to when clicked.
 
