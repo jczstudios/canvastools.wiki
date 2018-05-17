@@ -1,5 +1,5 @@
 A CanvasTools Application that can be registered through the API.
-### Body
+### Properties
 ***
 * `name`: `String` The name of the application.
 * `owner`: `String` The plain text name of the owner of the application.
