@@ -16,23 +16,30 @@ Each application has its own content area in the CanvasTools Control Panel. Appl
 ```
 // The ID of the CanvasTools Chrome Extension (Don't change this)
 var editorExtensionId = "gmdmngbeceipkojacdoljnllcnfpdgce";
-  var application = {
-    register: {
-      details: 'In order to use your Canvas account for a demo.',
-      owner: 'CanvasTools Demo',
-      homepageURL: 'https://canvastools-demo.glitch.me/',
-      description: 'CanvasTools Demo allows user to see what CanvasTools Applications looks like in action!',
-      tokenName: 'CanvasTools Demo',
-      name: 'CanvasTools Demo'
+// The ID of the CanvasTools Chrome Extension (Don't change this)
+var application = {
+    setContent: {
+      tokenID: response.tokenID,
+      content: '<h4>Welcome to the CanvasTools Application Demo Content Area!</h4>',
+      buttons: [
+        {
+          name: 'Open Demo',
+          link: 'https://canvastools-demo.glitch.me/'
+        },
+        {
+          name: 'Open Google',
+          link: 'https://google.com'
+        }
+      ]
     }
+}
+chrome.runtime.sendMessage(editorExtensionId, {application: application}, function(response) {
+  if (response === false) {
+    alert('Could not set application content!')
+  } else {
+    console.log(response)
   }
-  chrome.runtime.sendMessage(editorExtensionId, {application: application}, function(response) {
-    if (response === false) {
-      // The user clicked the "Deny" button. 
-    } else {
-      console.log(response);
-    }
-  });
+});
 ```
 Executing the above code would result in a message popup that looks like this:
 ![](https://i.imgur.com/mRaCEQ9.png)
