@@ -2,8 +2,8 @@ Each application has its own content area in the CanvasTools Control Panel. Appl
 ### Request Body
 ***
 * `tokenID`: `String` Submit the ID of the token you received when you first used the register API on your application.
-* `content`: `String` A body of text that will be displayed to the user. You can use this to provide details on the status of your application, the user's information, etc.
-* `buttons`: `Array` An array of `button`s your application will contain.
+* `content`: `String` HTML you want to display in the [application content area](https://imgur.com/vt7TCGa). You can use this to provide details on the status of your application, the user's information, etc.
+* `buttons`: `Array` An array of `button`s [your application will contain](https://imgur.com/Z0lnUPW).
 * `button`: `Object` An object that goes inside the `buttons` array.
 * `button.name`: `String` The name of the button that will be displayed to the user.
 * `button.link`: `String` The URL the button will navigate to when clicked.
