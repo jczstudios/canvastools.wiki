@@ -7,7 +7,7 @@ A CanvasTools Application that can be registered through the API.
 * `description`: `String` A description of what the application does.
 * `site`: `String` Partial URL of the site that called the register function.
 * `details`: `String` We recommend using this field to explain to the user why you need to have account access.
-* `token`: The token
+* `token`: The access token you can use with the Canvas API. Token can be appended to all Canvas API requests (https://canvas.instructure.com/api/v1/courses?access_token=)
 * `tokenID`: `String` The ID of the token, this is required for future CanvasTools API calls. We recommend storing it in your database or in cookies.
 * `tokenName`: `String` The name of the token that will show up in Canvas settings.
 * `userID`: `String` The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
