@@ -16,6 +16,13 @@ If user hit the "deny" button, the response will return back false. Otherwise:
 * `canvasDomain`: Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
 * `tokenID`: The ID of the token, this is required for future CanvasTools API calls. We recommend storing it in your database or in cookies.
 * The response will also contain your request body.
+### Building a Canvas API URL
+***
+To call the Canvas API, use a format like this after receiving a response from the CanvasTools API. This URL is for the [Canvas "Get user profile" API](https://canvas.instructure.com/doc/api/users.html#method.profile.settings).
+```
+var url = response.canvasDomain + '/api/v1/users/' + response.userID + '/profile?access_token=' + token;
+console.log(url)
+```
 ### API Use
 ***
 ```
