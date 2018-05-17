@@ -14,7 +14,7 @@ If user hit the "deny" button, the response will return back false. Otherwise:
 * `token`: The access token you can use with the [Canvas API](https://canvas.instructure.com/doc/api/index.html). Token can be appended to all Canvas API requests (**https://canvas.instructure.com/api/v1/courses?access_token=<ACCESS-TOKEN>**)
 * `userID`: The ID of the Canvas LMS user. This will be needed to perform any actions on the user.
 * `canvasDomain`: Needed for all API calls, this is the domain you call from. (**https://canvas.instructure.com**)
-* `tokenID`: The ID of the token, this is not usually needed but could be handy to have.
+* `tokenID`: The ID of the token, this is required for future CanvasTools API calls. We recommend storing it in your database or in cookies.
 * The response will also contain your request body.
 ### API Use
 ***
