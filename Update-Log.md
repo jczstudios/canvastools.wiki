@@ -1,3 +1,13 @@
+### 0.0.4.1 _(4/25/2018)_
+***
+* Message compose in the CanvasTools popup has a new recipient search
+* After message is sent users can continue their full conversations
+* Added the CanvasTools Inbox to the CanvasTools Quick Launcher and the control panel
+* Added message attachments after sending the initial message through the popup
+* Added new file manager
+* Right-clicking files allows you to upload them directly to Canvas as well as submitting assignments
+* After downloading files you can upload them with a notification that will show up
+* Bug fixes (CanvasTools Application button glitches)
 ### 0.0.3.4 _(4/16/2018)_
 ***
 * Added Editor API and new Applications API
