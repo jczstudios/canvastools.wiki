@@ -1,3 +1,8 @@
+### 0.0.4.4 _(09/19/2020)_
+***
+* Updated copyright information
+* Changed outdated text
+* UPDATE: As of 0/9/21/2020, Google has deprecated the current payment system for CanvasTools Premium and other in-app purchases. We will look for new solutions and offer license upgrades for those that have already purchased.
 ### 0.0.4.1 - 0.0.4.2 _(4/25/2018)_
 ***
 * Message compose in the CanvasTools popup has a new recipient search
